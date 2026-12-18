@@ -1,45 +1,104 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StickersTunning — naklejki samochodowe</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StickersTunning | Sklep z naklejkami</title>
 <style>
-:root{--red:#e32636;--bg:#0b0b0d;--panel:#17171b;--muted:#b9b9c1}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
-header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29292e}
-.logo{font-size:25px;font-weight:900;font-style:italic;letter-spacing:-1px}.logo span{color:var(--red)}
-nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{padding:76px 7%;background:linear-gradient(110deg,#111 0%,#111 55%,#300d13 100%)}
-.tag{color:var(--red);font-weight:bold;letter-spacing:3px;font-size:12px}
-h1{font-size:clamp(38px,7vw,72px);line-height:.98;margin:16px 0;max-width:760px;text-transform:uppercase}
-h1 span{color:var(--red)}.hero p{color:var(--muted);max-width:520px;line-height:1.6}
-.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:14px 22px;font-weight:bold;margin-top:16px;border-radius:3px}
-section{padding:54px 7%}.section-title{font-size:30px;text-transform:uppercase;margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:var(--panel);padding:24px;border:1px solid #29292e;border-radius:5px}
-.card h3{margin:8px 0}.card p{color:var(--muted);font-size:14px;line-height:1.5}
-.symbol{font-size:32px}.price{color:var(--red);font-weight:bold}
-.note{font-size:12px;color:#92929b;margin-top:20px}
-footer{padding:28px 7%;border-top:1px solid #29292e;color:var(--muted);font-size:13px}
-@media(max-width:600px){header{display:block}nav{margin-top:15px}nav a{margin:0 14px 0 0}.hero{padding-top:55px}}
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{background:#080808;padding:22px;text-align:center;border-bottom:3px solid #e32636}
+.logo{font-size:30px;font-weight:900;font-style:italic}
+.logo span{color:#e32636}
+header p{color:#aaa;margin:8px 0}
+nav{display:flex;justify-content:center;gap:22px;padding:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(120deg,#171717,#31090d)}
+.hero h1{font-size:38px;margin:0 0 15px}
+.hero h1 span{color:#ef2638}
+.hero p{color:#ccc}
+.btn{display:inline-block;background:#e32636;color:white;border:0;padding:13px 22px;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none}
+section{padding:30px 18px;max-width:1100px;margin:auto}
+h2{text-align:center;text-transform:uppercase}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.product{background:#1b1b1b;border:1px solid #333;border-radius:9px;overflow:hidden;text-align:center;padding-bottom:18px}
+.product .photo{height:150px;background:#292929;display:flex;align-items:center;justify-content:center;font-size:65px}
+.product h3{margin:15px 5px 8px}
+.price{color:#ff3547;font-size:22px;font-weight:bold;margin:12px}
+.product button{margin-top:5px}
+.cart{background:#1b1b1b;padding:20px;border-radius:9px}
+.cart-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #444}
+.cart button{cursor:pointer}
+footer{text-align:center;background:#080808;padding:28px;color:#aaa;margin-top:35px}
 </style>
 </head>
 <body>
-<header><div class="logo">♛ STICKERS<span>TUNNING</span></div><nav><a href="#kategorie">Kategorie</a><a href="#produkty">Produkty</a><a href="#kontakt">Kontakt</a></nav></header>
-<main>
-<div class="hero"><div class="tag">TUNING • STYL • PASJA</div><h1>Twoje auto.<br><span>Twój styl.</span></h1><p>Naklejki samochodowe dla tych, którzy chcą wyróżnić swoje auto. Wybierz wzór i nadaj mu charakter.</p><a class="btn" href="#produkty">ZOBACZ PRODUKTY</a></div>
-<section id="kategorie"><h2 class="section-title">Wybierz kategorię</h2><div class="grid">
-<div class="card"><div class="symbol">⚡</div><h3>Sportowe</h3><p>Dynamiczne wzory i motywy inspirowane motorsportem.</p></div>
-<div class="card"><div class="symbol">♛</div><h3>Napisy</h3><p>Wyraziste napisy, hasła i personalizowane oznaczenia.</p></div>
-<div class="card"><div class="symbol">🏁</div><h3>Tuning</h3><p>Grafiki dla fanów modyfikacji i motoryzacyjnego stylu.</p></div>
-</div></section>
-<section id="produkty"><h2 class="section-title">Popularne produkty</h2><div class="grid">
-<div class="card"><div class="symbol">〰</div><h3>Sticker Sport</h3><p>Sportowy wzór na szybę lub karoserię.</p><div class="price">od 15 zł</div></div>
-<div class="card"><div class="symbol">♛</div><h3>Crown Style</h3><p>Motyw korony dla mocnego wyglądu auta.</p><div class="price">od 12 zł</div></div>
-<div class="card"><div class="symbol">🏁</div><h3>Race Line</h3><p>Klasyczny motyw wyścigowy.</p><div class="price">od 18 zł</div></div>
-<div class="card"><div class="symbol">✦</div><h3>Custom</h3><p>Zapytaj o naklejkę z własnym napisem.</p><div class="price">wycena indywidualna</div></div>
-</div><p class="note">Produkty i ceny są przykładowe — przed uruchomieniem sprzedaży trzeba je uzupełnić.</p></section>
-<section id="kontakt"><h2 class="section-title">Kontakt</h2><div class="card"><h3>Masz pomysł na naklejkę?</h3><p>Napisz do nas. Dane kontaktowe i zasady zakupów zostaną uzupełnione przed startem sprzedaży.</p><p class="note">Sklep demonstracyjny — nie obsługuje jeszcze prawdziwych zamówień ani płatności.</p></div></section>
-</main><footer>© StickersTunning • Tuning, pasja i styl.</footer>
-</body></html>
+<header>
+<div class="logo">STICKERS<span>TUNNING</span></div>
+<p>NAKLEJKI • STYL • MOTORYZACJA</p>
+</header>
+<nav>
+<a href="#home">GŁÓWNA</a>
+<a href="#produkty">PRODUKTY</a>
+<a href="#koszyk">KOSZYK 🛒 (<span id="count">0</span>)</a>
+</nav>
+<div class="hero" id="home">
+<h1>WYRAŹ SWÓJ <span>STYL!</span></h1>
+<p>Odmień swoje auto dzięki naklejkom StickersTunning.</p>
+<a class="btn" href="#produkty">ZOBACZ PRODUKTY</a>
+</div>
+<section id="produkty">
+<h2>NASZE PRODUKTY</h2>
+<div class="products" id="products"></div>
+</section>
+<section id="koszyk">
+<h2>TWÓJ KOSZYK</h2>
+<div class="cart">
+<div id="items">Twój koszyk jest pusty.</div>
+<h3>Razem: <span id="total">0,00 zł</span></h3>
+<button class="btn" onclick="order()">ZŁÓŻ ZAMÓWIENIE</button>
+</div>
+</section>
+<footer>
+<strong>STICKERSTUNNING</strong>
+<p>Sklep z naklejkami dla fanów motoryzacji.</p>
+</footer>
+<script>
+const products=[
+{name:"Naklejka Racing",price:15,emoji:"🏁"},
+{name:"Naklejka Turbo",price:18,emoji:"🔥"},
+{name:"Naklejka JDM",price:20,emoji:"🚗"},
+{name:"Naklejka Drift",price:15,emoji:"💨"},
+{name:"Naklejka Sport",price:17,emoji:"⚡"},
+{name:"Naklejka Custom",price:25,emoji:"👑"}
+];
+let cart=[];
+const money=n=>n.toFixed(2).replace(".",",")+" zł";
+function renderProducts(){
+document.getElementById("products").innerHTML=products.map((p,i)=>`
+<div class="product">
+<div class="photo">${p.emoji}</div>
+<h3>${p.name}</h3>
+<div class="price">${money(p.price)}</div>
+<button class="btn" onclick="add(${i})">DODAJ DO KOSZYKA</button>
+</div>`).join("");
+}
+function add(i){cart.push(products[i]);renderCart()}
+function remove(i){cart.splice(i,1);renderCart()}
+function renderCart(){
+document.getElementById("count").textContent=cart.length;
+document.getElementById("items").innerHTML=cart.length?cart.map((p,i)=>`
+<div class="cart-item"><span>${p.name} – ${money(p.price)}</span>
+<button onclick="remove(${i})">Usuń</button></div>`).join(""):"Twój koszyk jest pusty.";
+document.getElementById("total").textContent=money(cart.reduce((s,p)=>s+p.price,0));
+}
+function order(){
+if(!cart.length){alert("Najpierw dodaj produkt do koszyka!");return}
+alert("Koszyk działa! Skontaktuj się ze sklepem, aby ustalić zamówienie. System płatności i wysyłki wymaga jeszcze konfiguracji.");
+}
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
