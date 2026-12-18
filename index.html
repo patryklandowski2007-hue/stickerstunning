@@ -121,30 +121,31 @@ const products = [
     price: 15,
     emoji: "🏁",
     description: "Zaczepny motyw dla osób z dystansem do siebie."
-    },
+  },
   {
     name: "DOWÓZ ZIOŁA 24/H",
     price: 15,
     emoji: "🌿",
     image: "file_00000000b56881f4b9230159606d7975.png",
     description: "Humorystyczny projekt z przymrużeniem oka."
-    },
+  },
   {
     name: "1.9 TDI",
-price: 15,
-emoji: "🏎️",
-image: "19tdi.png",
+    price: 15,
+    emoji: "🏎️",
+    image: "19tdi.png",
     description: "Diesel power. Legenda, której nie trzeba przedstawiać."
   }
 ];
-
-const finishes = [
+  const finishes = [
   {name:"Białe", extra:0},
   {name:"Holograficzne", extra:10},
   {name:"Chromowane", extra:5}
 ];
 
 let cart = [];
+
+
 
 function money(value) {
   return value.toFixed(2).replace(".", ",") + " zł";
