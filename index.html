@@ -80,11 +80,25 @@ document.getElementById("products").innerHTML=products.map((p,i)=>`
 <div class="product">
 <div class="photo">${p.emoji}</div>
 <h3>${p.name}</h3>
-<div class="price">${money(p.price)}</div>
+<select id="variant-${i}" onchange="updatePrice(${i})">
+<option value="0">Biała – cena podstawowa</option>
+<option value="10">HOLO – dopłata 10 zł</option>
+<option value="5">CHROM – dopłata 5 zł</option>
+</select>
+<div class="price" id="variant-price-${i}">${money(p.price)}</div>
 <button class="btn" onclick="add(${i})">DODAJ DO KOSZYKA</button>
 </div>`).join("");
 }
-function add(i){cart.push(products[i]);renderCart()}
+function updatePrice(i){
+let extra=Number(document.getElementById("variant-"+i).value);
+document.getElementById("variant-price-"+i).textContent=money(products[i].price+extra);
+}
+function add(i){
+let extra=Number(document.getElementById("variant-"+i).value);
+let variant=extra===10?"HOLO":extra===5?"CHROM":"BIAŁA";
+cart.push({...products[i],name:products[i].name+" ("+variant+")",price:products[i].price+extra});
+renderCart();
+}
 function remove(i){cart.splice(i,1);renderCart()}
 function renderCart(){
 document.getElementById("count").textContent=cart.length;
